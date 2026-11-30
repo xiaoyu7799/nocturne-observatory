@@ -1,0 +1,40 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "state": "Reserved",
+      "blocked": "Unallocated",
+      "horizontalOverflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "state": "Reserved",
+      "blocked": "Unallocated",
+      "horizontalOverflow": false,
+      "pageErrors": []
+    }
+  ],
+  "provider": {
+    "calls": [
+      "eth_requestAccounts",
+      "eth_chainId",
+      "wallet_switchEthereumChain",
+      "wallet_addEthereumChain",
+      "wallet_switchEthereumChain",
+      "eth_accounts",
+      "eth_chainId",
+      "eth_accounts",
+      "eth_chainId",
+      "eth_accounts",
+      "eth_chainId",
+      "eth_accounts",
+      "eth_chainId",
+      "eth_sendTransaction",
+      "eth_chainId"
+    ],
+    "notes": "Controlled EIP-1193 routing and refusal. Funded public test addresses configure UI roles; no real extension write was performed."
+  }
+}

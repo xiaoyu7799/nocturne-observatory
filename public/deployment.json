@@ -1,0 +1,8 @@
+{
+  "address": "0xBe65D9376e27F3fBf07709d9a20c158985fd1795",
+  "deploymentHash": "0x286c98d52f6d6507f673f403080fe9ebfb3c3bbbb9cb04bbdc7e6d0c63398ec5",
+  "receipts": {
+    "1": "0xf8827629cafa64c48e3e647b5bc7d81c08b336f389102ae66da84bcfb5491182",
+    "2": "0xa2e033acecda3a59074aeb75666482dbb477a4f876242293c0991607fe29c464"
+  }
+}

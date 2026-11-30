@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1118">
+<meta name="description" content="Allocate shared observing windows using independently verified NASA JPL ephemerides.">
+<title>Nocturne Observatory — The observing ledger</title>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="./"><span class="emblem" aria-hidden="true"></span><span>Nocturne<small>OBSERVATORY</small></span></a>
+  <nav aria-label="Main"><a href="#ledger">Observing ledger</a><a class="rules-nav" href="#method">Method</a></nav>
+  <button id="wallet-open" class="outline">Connect Wallet</button>
+</header>
+<main>
+  <section class="hero">
+    <figure class="portrait"><img src="./gemini-night.jpg" alt="Gemini North observatory beneath long-exposure star trails"><figcaption>Maunakea, Hawaiʻi · Gemini North</figcaption></figure>
+    <div class="hero-copy">
+      <p class="micro"><span class="glint"></span> Shared telescope scheduling</p>
+      <h1>The night<br>has <em>conditions.</em></h1>
+      <p class="lede">An observing ledger for teams sharing telescope time. Independently verified ephemerides decide which target gets the hour.</p>
+      <div class="hero-actions"><a class="gold-button" href="#ledger">Open observing ledger <span aria-hidden="true">↓</span></a><a class="text-button" href="#method">Read the method</a></div>
+    </div>
+    <div class="site-mark"><span>19°49′ N</span><span>155°28′ W</span><span>4,205 m</span></div>
+  </section>
+  <section id="ledger" class="ledger">
+    <div class="section-heading"><div><p class="micro">Stable Studionet · 61999</p><h2>Observing ledger</h2></div><button id="new-window" class="gold-button">Schedule an hour</button></div>
+    <section class="registry" aria-label="Window registry">
+      <div class="registry-top"><h3>Recent windows</h3><form id="find"><label for="lookup">Window ID</label><input id="lookup" inputmode="numeric" pattern="[0-9]+" required><button class="outline">Find</button></form><button class="outline refresh" id="refresh">Refresh</button></div>
+      <div id="window-list" class="window-list"></div>
+    </section>
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+    <article id="window" class="window-detail" aria-label="Selected observing window"><p>Connecting to the observing ledger…</p></article>
+  </section>
+  <section id="method" class="method">
+    <div><p class="micro">Allocation method</p><h2>Measure the whole hour.</h2><p>Observing teams share the same reference site, clock and sampling rule. The record includes the candidate heights at five UTC checkpoints and the decision they produced. Reservations belong to the scheduler’s own observing program at a shared reference point.</p><a class="text-button" href="https://ssd.jpl.nasa.gov/horizons/manual.html">Read the JPL Horizons manual</a></div>
+    <ol><li><h3>Freeze the window</h3><p>The scheduler fixes a date, UTC hour and minimum elevation. Up to two separate applicants nominate targets. Each nomination verifies and records its own trajectory.</p></li><li><h3>Check darkness and altitude</h3><p>Each validator reads the official target elevation and solar-presence marker for every checkpoint. All five markers must indicate astronomical night.</p></li><li><h3>Offer a single reservation</h3><p>The eligible target with the highest minimum altitude wins. An exact tie favors the earlier recorded application. Only the winner can confirm.</p></li></ol>
+  </section>
+</main>
+<footer><span>Nocturne Observatory</span><a id="contract-link" hidden>Contract explorer</a><a href="https://commons.wikimedia.org/wiki/File:Gemini_North_at_night_(noao-02833).jpg">Photo: International Gemini Observatory/NOIRLab/NSF/AURA</a></footer>
+<dialog id="wallet"><div class="dialog-title"><h2>Connect Wallet</h2><button data-close="wallet" aria-label="Close wallet">×</button></div><p id="identity">No wallet connected.</p><div id="providers" class="button-row"></div><button id="switch" class="outline" hidden>Switch to Studionet</button><hr><h3>Demo / Test Wallet</h3><p>Disposable accounts in this browser tab. Reloading or resetting discards the signing keys.</p><div class="button-row"><button class="outline" data-demo="Scheduler">Demo scheduler</button><button class="outline" data-demo="Applicant A">Demo applicant A</button><button class="outline" data-demo="Applicant B">Demo applicant B</button><button class="outline" id="fund" hidden>Get test GEN</button><button class="outline" id="reset">Reset demo wallets</button><button class="outline" id="disconnect">Disconnect</button></div><p id="wallet-note" role="status"></p></dialog>
+<dialog id="schedule"><div class="dialog-title"><h2>Schedule an hour</h2><button data-close="schedule" aria-label="Close schedule">×</button></div><form id="schedule-form"><label>Program title<input name="title" maxlength="70" required></label><label>UTC date<input name="date" type="date" min="2000-01-01" max="2099-12-31" required></label><label>UTC starting hour<input name="hour" type="number" min="0" max="23" required></label><label>Minimum target elevation (°)<input name="floor" type="number" min="10" max="60" value="20" required></label><button class="gold-button">Review schedule</button></form></dialog>
+<dialog id="nomination"><div class="dialog-title"><h2>Nominate a target</h2><button data-close="nomination" aria-label="Close nomination">×</button></div><form id="nomination-form"><label>Solar system object<select name="target" id="nomination-target"></select></label><button class="gold-button">Review application</button></form></dialog>
+<dialog id="sign"><div class="dialog-title"><h2>Review transaction</h2><button data-close="sign" aria-label="Cancel signing">×</button></div><p id="sign-details"></p><button id="sign-confirm" class="gold-button">Sign transaction</button></dialog>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>

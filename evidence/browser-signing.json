@@ -1,0 +1,75 @@
+{
+  "transactions": [
+    {
+      "label": "Browser scheduler opens an observing hour",
+      "hash": "0x3da285f1f719c7195224acebb21023c101fd83a98eca123d1f7e0f1f3a0616a7",
+      "uiReadback": "Applications open",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser applicant nominates Saturn",
+      "hash": "0x1c79f48c9a579c0c4d83d6b5f4f0d4553b565bdcbc43bc3d514722301f48ef37",
+      "uiReadback": "Applications open",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser scheduler allocates the observing hour",
+      "hash": "0xfef46a7ca609f3429a1a7efbfbe6e27ef6ce853058c9af08f8cb6ea68a178ef5",
+      "uiReadback": "Offer pending",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser applicant confirms the reservation",
+      "hash": "0xace7c0e8086e0aad60ad66e0e6ffac633390d5de7d17f48380e73cda827ba02a",
+      "uiReadback": "Reserved",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    }
+  ],
+  "mode": "Browser Demo / Test Wallet",
+  "viewport": [
+    1440,
+    1000
+  ],
+  "windowId": 3,
+  "calendarExportVerified": true,
+  "address": "0xBe65D9376e27F3fBf07709d9a20c158985fd1795",
+  "latestFinal": {
+    "title": "Saturn observer session",
+    "start": "2026-12-04T08",
+    "floor": 20,
+    "scheduler": "0x444F671A62ba80BC3E02A1aA9D6675F6738c944d",
+    "candidates": [
+      {
+        "wallet": "0x83a20672dD1a142C43f51c6B1C68dF53545f4847",
+        "target": "699",
+        "samples": [
+          5554,
+          5243,
+          4921,
+          4593,
+          4259
+        ],
+        "solar": [
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT",
+          "NIGHT"
+        ],
+        "floor": 4259,
+        "eligible": true
+      }
+    ],
+    "state": "RESERVED",
+    "winner": "0x83a20672dD1a142C43f51c6B1C68dF53545f4847",
+    "reason": "SELECTED"
+  }
+}

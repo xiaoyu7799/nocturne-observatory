@@ -1,0 +1,718 @@
+{
+  "chainId": 61999,
+  "signing": "Independent ephemeral Studionet test wallets, SDK signatures",
+  "wallets": {
+    "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+    "saturn": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+    "mars": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44"
+  },
+  "sourceSha256": "40009c79acf9e7990a314878da6adcd7b5c3a7b252080796f5b3da45b2c097ef",
+  "transactions": [
+    {
+      "label": "Deploy",
+      "hash": "0x286c98d52f6d6507f673f403080fe9ebfb3c3bbbb9cb04bbdc7e6d0c63398ec5",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "agree",
+        "idle",
+        "agree"
+      ],
+      "latestFinal": 0
+    },
+    {
+      "label": "Open night window",
+      "hash": "0x9a21da3084827ac9617a8895fdc0494ed4f3ecff3cdf9a4927098b2085c53864",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "idle",
+        "agree",
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": 1
+    },
+    {
+      "label": "Open daylight window",
+      "hash": "0xe7691292187024a95ad079a49d2380dd939330c18e7156b382c6a52d56d8460f",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "agree",
+        "agree",
+        "idle"
+      ],
+      "latestFinal": 2
+    },
+    {
+      "label": "Nominate Saturn",
+      "hash": "0xca3077f6bb24d85241b4f5b55d03c3c514a3a372b9690b9a3be251c139636378",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "idle",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349
+          }
+        ],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Nominate Mars",
+      "hash": "0x601de3e23700768ec6ba6e311a5c58196940f8762668a5e790381b4eabf6dd7c",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "idle",
+        "agree",
+        "idle"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349
+          },
+          {
+            "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+            "target": "499",
+            "samples": [
+              -2167,
+              -1840,
+              -1510,
+              -1176,
+              -839
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": -2167
+          }
+        ],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Nominate daytime Saturn",
+      "hash": "0x12e994219bf5417416998d43951b5c777c0b2b9ca7e61ad90ef6706ea3199660",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "idle",
+        "idle",
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Daylight exclusion",
+        "start": "2026-12-03T20",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              -5501,
+              -5197,
+              -4883,
+              -4560,
+              -4232
+            ],
+            "solar": [
+              "*",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "floor": -5501
+          }
+        ],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Allocate verified candidates",
+      "hash": "0x219904ccb785af77e689015a23029d1c33707ca837e647bb7d79b6277829b30f",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349,
+            "eligible": true
+          },
+          {
+            "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+            "target": "499",
+            "samples": [
+              -2167,
+              -1840,
+              -1510,
+              -1176,
+              -839
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": -2167,
+            "eligible": false
+          }
+        ],
+        "state": "OFFERED",
+        "winner": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+        "reason": "SELECTED"
+      }
+    },
+    {
+      "label": "Reject losing applicant",
+      "hash": "0x905a199e5d5676bc05d9bf2d59b6119b19a487274517c9f38daec67407ee4505",
+      "status": "FINALIZED",
+      "execution": "ERROR",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AU9ubHkgdGhlIHNlbGVjdGVkIGFwcGxpY2FudCBjYW4gY29uZmlybSBhbiBvdXRzdGFuZGluZyBvZmZlcg==",
+        "status": "rollback",
+        "payload": "Only the selected applicant can confirm an outstanding offer"
+      },
+      "votes": [
+        "idle",
+        "agree",
+        "agree",
+        "agree",
+        "idle"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349,
+            "eligible": true
+          },
+          {
+            "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+            "target": "499",
+            "samples": [
+              -2167,
+              -1840,
+              -1510,
+              -1176,
+              -839
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": -2167,
+            "eligible": false
+          }
+        ],
+        "state": "RESERVED",
+        "winner": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+        "reason": "SELECTED"
+      }
+    },
+    {
+      "label": "Close daylight window",
+      "hash": "0xa2e033acecda3a59074aeb75666482dbb477a4f876242293c0991607fe29c464",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "idle",
+        "idle",
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Daylight exclusion",
+        "start": "2026-12-03T20",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              -5501,
+              -5197,
+              -4883,
+              -4560,
+              -4232
+            ],
+            "solar": [
+              "*",
+              "*",
+              "*",
+              "*",
+              "*"
+            ],
+            "floor": -5501,
+            "eligible": false
+          }
+        ],
+        "state": "UNALLOCATED",
+        "winner": "",
+        "reason": "TWILIGHT"
+      }
+    },
+    {
+      "label": "Confirm selected reservation",
+      "hash": "0xf8827629cafa64c48e3e647b5bc7d81c08b336f389102ae66da84bcfb5491182",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "agree",
+        "idle",
+        "idle"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349,
+            "eligible": true
+          },
+          {
+            "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+            "target": "499",
+            "samples": [
+              -2167,
+              -1840,
+              -1510,
+              -1176,
+              -839
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": -2167,
+            "eligible": false
+          }
+        ],
+        "state": "RESERVED",
+        "winner": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+        "reason": "SELECTED"
+      }
+    },
+    {
+      "label": "Reject duplicate confirmation",
+      "hash": "0xc7bb0530da973e37aab2320bdff501d53dbf39fe17ec258635f9974abd96c323",
+      "status": "FINALIZED",
+      "execution": "ERROR",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AU9ubHkgdGhlIHNlbGVjdGVkIGFwcGxpY2FudCBjYW4gY29uZmlybSBhbiBvdXRzdGFuZGluZyBvZmZlcg==",
+        "status": "rollback",
+        "payload": "Only the selected applicant can confirm an outstanding offer"
+      },
+      "votes": [
+        "idle",
+        "agree",
+        "agree",
+        "idle",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+        "candidates": [
+          {
+            "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+            "target": "699",
+            "samples": [
+              5636,
+              5327,
+              5008,
+              4681,
+              4349
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": 4349,
+            "eligible": true
+          },
+          {
+            "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+            "target": "499",
+            "samples": [
+              -2167,
+              -1840,
+              -1510,
+              -1176,
+              -839
+            ],
+            "solar": [
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT",
+              "NIGHT"
+            ],
+            "floor": -2167,
+            "eligible": false
+          }
+        ],
+        "state": "RESERVED",
+        "winner": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+        "reason": "SELECTED"
+      }
+    },
+    {
+      "label": "Reject duplicate observing hour",
+      "hash": "0xdfd5c6a4bea5331064150a443f422dc2e23e362f23a11581a6f6560607540a68",
+      "status": "FINALIZED",
+      "execution": "ERROR",
+      "consensus": "MAJORITY_AGREE",
+      "result": {
+        "raw": "AVRoaXMgb2JzZXJ2YXRvcnkgcHJvZ3JhbSBhbHJlYWR5IGhhcyBhIHdpbmRvdyBhdCB0aGF0IGhvdXI=",
+        "status": "rollback",
+        "payload": "This observatory program already has a window at that hour"
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "agree",
+        "idle",
+        "idle"
+      ],
+      "latestFinal": 3
+    }
+  ],
+  "address": "0xBe65D9376e27F3fBf07709d9a20c158985fd1795",
+  "latestFinal": {
+    "night": {
+      "title": "Saturn after dark",
+      "start": "2026-12-03T08",
+      "floor": 20,
+      "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+      "candidates": [
+        {
+          "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+          "target": "699",
+          "samples": [
+            5636,
+            5327,
+            5008,
+            4681,
+            4349
+          ],
+          "solar": [
+            "NIGHT",
+            "NIGHT",
+            "NIGHT",
+            "NIGHT",
+            "NIGHT"
+          ],
+          "floor": 4349,
+          "eligible": true
+        },
+        {
+          "wallet": "0xC007Df8Fc2c6472dF35dA03904ca72Fa8fF1Fa44",
+          "target": "499",
+          "samples": [
+            -2167,
+            -1840,
+            -1510,
+            -1176,
+            -839
+          ],
+          "solar": [
+            "NIGHT",
+            "NIGHT",
+            "NIGHT",
+            "NIGHT",
+            "NIGHT"
+          ],
+          "floor": -2167,
+          "eligible": false
+        }
+      ],
+      "state": "RESERVED",
+      "winner": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+      "reason": "SELECTED"
+    },
+    "daylight": {
+      "title": "Daylight exclusion",
+      "start": "2026-12-03T20",
+      "floor": 20,
+      "scheduler": "0xa3aAc165943747eA62789E6cb6FA69966B78a9A2",
+      "candidates": [
+        {
+          "wallet": "0x0E1DC7323f54Abd7FDA0173995859cbE460A8771",
+          "target": "699",
+          "samples": [
+            -5501,
+            -5197,
+            -4883,
+            -4560,
+            -4232
+          ],
+          "solar": [
+            "*",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "floor": -5501,
+          "eligible": false
+        }
+      ],
+      "state": "UNALLOCATED",
+      "winner": "",
+      "reason": "TWILIGHT"
+    }
+  }
+}

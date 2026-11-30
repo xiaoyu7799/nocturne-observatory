@@ -1,0 +1,75 @@
+{
+  "transactions": [
+    {
+      "label": "Browser scheduler opens an observing hour",
+      "hash": "0xb98281526e4dcf6ff68a9371dff6eab27c0c00452c1269d0461682143c81ad0f",
+      "uiReadback": "Applications open",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser applicant nominates Saturn",
+      "hash": "0xa9437c8aecfb52af58b3d8f68fdde70cec5acded9b224beef0bbe6ef083cfc47",
+      "uiReadback": "Applications open",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser scheduler allocates the observing hour",
+      "hash": "0x47ea56eb37c6982849f1b64ce44c6c0b44dae42c13ab2850619da2b3338404b1",
+      "uiReadback": "Offer pending",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    },
+    {
+      "label": "Browser applicant confirms the reservation",
+      "hash": "0xc7b64cd4545de66add6769208db7e7aa60e8e3a5b9d9ddc23d889b72d317e1a8",
+      "uiReadback": "Reserved",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "consensus": "MAJORITY_AGREE"
+    }
+  ],
+  "mode": "Browser Demo / Test Wallet",
+  "viewport": [
+    1440,
+    1000
+  ],
+  "windowId": 3,
+  "calendarExportVerified": true,
+  "address": "0x16954Dd5f2Ce12bcCeBD1d584b04e3d224dEB7f1",
+  "latestFinal": {
+    "title": "Saturn observer session",
+    "start": "2026-12-04T08",
+    "floor": 20,
+    "scheduler": "0x2568506Da177e655D04518A90D13a7024B495806",
+    "candidates": [
+      {
+        "wallet": "0xE367Eb7d3e0641f4D8C7428C5460665B884508Cb",
+        "target": "699",
+        "samples": [
+          5554,
+          5243,
+          4921,
+          4593,
+          4259
+        ],
+        "floor": 4259,
+        "eligible": true
+      }
+    ],
+    "sun": [
+      -5917,
+      -6264,
+      -6611,
+      -6958,
+      -7304
+    ],
+    "state": "RESERVED",
+    "winner": "0xE367Eb7d3e0641f4D8C7428C5460665B884508Cb",
+    "reason": "SELECTED"
+  }
+}

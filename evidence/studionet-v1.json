@@ -1,0 +1,252 @@
+{
+  "chainId": 61999,
+  "signing": "Independent ephemeral Studionet test wallets, SDK signatures",
+  "wallets": {
+    "scheduler": "0x90cD8C47b482369cc55708991d10c77899D7FDa5",
+    "saturn": "0x87899b6b1BE73b3b22604cC3B810D41450e76212",
+    "mars": "0x0d3C7c127563af6e6e4075871E72855AB02F7Fd2"
+  },
+  "sourceSha256": "464704a78c91d3a781ad080d213ee34cb2bcbcd3df93294a95db3fb76ee5cf88",
+  "transactions": [
+    {
+      "label": "Deploy",
+      "hash": "0xd1da6343d37a466f80aa03ec45a288f70fcbc913876f88a99f8dfc39536884b1",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "idle",
+        "agree",
+        "agree"
+      ]
+    },
+    {
+      "label": "Open night window",
+      "hash": "0xee41fc4488b00965487affd768c39447a6b31ef62b65e95d80fac8347b9e05b9",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "idle",
+        "idle",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": 1
+    },
+    {
+      "label": "Open daylight window",
+      "hash": "0x9b22ec177c645ced250b9ef7179e2b74f89e2b4cddf0678a5180ad4a16d7f3ff",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "agree",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": 2
+    },
+    {
+      "label": "Nominate Mars",
+      "hash": "0xfafdaf1cfdc584615fef9ea7c270f6e7abc454dda47bdcc8814877cccb13949d",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "agree",
+        "agree",
+        "idle"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0x90cD8C47b482369cc55708991d10c77899D7FDa5",
+        "candidates": [
+          {
+            "wallet": "0x0d3C7c127563af6e6e4075871E72855AB02F7Fd2",
+            "target": "499"
+          },
+          {
+            "wallet": "0x87899b6b1BE73b3b22604cC3B810D41450e76212",
+            "target": "699"
+          }
+        ],
+        "sun": [],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Nominate Saturn",
+      "hash": "0x8e0c633f3fa5a3505d07a40d98d34d31a56acb3cbceb34d4ded0fe4f58e6b507",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "idle",
+        "agree",
+        "agree",
+        "idle",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0x90cD8C47b482369cc55708991d10c77899D7FDa5",
+        "candidates": [
+          {
+            "wallet": "0x0d3C7c127563af6e6e4075871E72855AB02F7Fd2",
+            "target": "499"
+          },
+          {
+            "wallet": "0x87899b6b1BE73b3b22604cC3B810D41450e76212",
+            "target": "699"
+          }
+        ],
+        "sun": [],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Nominate daytime Saturn",
+      "hash": "0x15e2a177e8a471b24fc44eb160163a5505d394cf24dc75cff7e3f496f699d1a4",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "agree",
+        "agree",
+        "idle",
+        "agree",
+        "agree"
+      ],
+      "latestFinal": {
+        "title": "Daylight exclusion",
+        "start": "2026-12-03T20",
+        "floor": 20,
+        "scheduler": "0x90cD8C47b482369cc55708991d10c77899D7FDa5",
+        "candidates": [
+          {
+            "wallet": "0x87899b6b1BE73b3b22604cC3B810D41450e76212",
+            "target": "699"
+          }
+        ],
+        "sun": [],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    },
+    {
+      "label": "Allocate using Horizons",
+      "hash": "0x92b545c2cc8afbeba9b168cd1761e423fb33d0d2536d80e830b27eafe21aaebd",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "result": {
+        "raw": "AAA=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            0
+          ],
+          "readable": "null"
+        }
+      },
+      "votes": [
+        "disagree",
+        "idle",
+        "disagree",
+        "idle",
+        "disagree"
+      ],
+      "latestFinal": {
+        "title": "Saturn after dark",
+        "start": "2026-12-03T08",
+        "floor": 20,
+        "scheduler": "0x90cD8C47b482369cc55708991d10c77899D7FDa5",
+        "candidates": [
+          {
+            "wallet": "0x0d3C7c127563af6e6e4075871E72855AB02F7Fd2",
+            "target": "499"
+          },
+          {
+            "wallet": "0x87899b6b1BE73b3b22604cC3B810D41450e76212",
+            "target": "699"
+          }
+        ],
+        "sun": [],
+        "state": "OPEN",
+        "winner": "",
+        "reason": ""
+      }
+    }
+  ],
+  "address": "0x3D3853681e91953Bcdcb8E6DFf900ace8fBDB9f3"
+}
